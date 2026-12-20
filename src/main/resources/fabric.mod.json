@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "anarchy",
+	"version": "${version}",
+	"name": "Anarchy Mod",
+	"description": "Lets you join servers Mojang blocked, which plain Minecraft shows as offline.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/anarchy-mod"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["net.kinggregv.anarchy.AnarchyClient"],
+		"modmenu": ["net.kinggregv.anarchy.compat.ModMenuIntegration"]
+	},
+	"mixins": [
+		{"config": "anarchy.mixins.json", "environment": "client"}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

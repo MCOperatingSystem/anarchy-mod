@@ -1,0 +1,6 @@
+{
+	"anarchy.title": "Anarchy Mod",
+	"anarchy.enabled": "Join servers Mojang blocked",
+	"anarchy.explain": "Mojang keeps a list of servers that plain Minecraft refuses to join and shows as offline. With this on, Minecraft ignores that list.",
+	"anarchy.allowed": "Mojang blocked %s. Joining anyway."
+}
